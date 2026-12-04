@@ -81,7 +81,7 @@ I specialize in architecting and developing robust full-stack applications. My c
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Aswin-cs&theme=react-dark&hide_border=true&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Aswin-cs&theme=github&hide_border=true&bg_color=FFFFFF&color=0969DA&line=0969DA&point=FFFFFF" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Aswin-cs&theme=github&hide_border=true&bg_color=FFFFFF&color=0969DA&line=0969DA&point=24292F" />
     <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Aswin-cs&theme=react-dark&hide_border=true&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF" alt="Activity Graph" />
   </picture>
 </div>
@@ -94,11 +94,11 @@ I specialize in architecting and developing robust full-stack applications. My c
 
 | Top Projects | Description | Tech Stack |
 |:---|:---|:---|
-| **[Smart Stadiums & Tournament](https://github.com/Aswin-cs/Smart-Stadiums-and-Tournament-Operations)** | Smart stadium management system with real-time tournament orchestration and IoT ops. | `JavaScript`, `Real-time`, `IoT` |
-| **[City Salon Marketplace](https://github.com/Aswin-cs/city-salon-marketplace)** | Full-featured salon services marketplace with service listings and integrated booking. | `TypeScript`, `Marketplace` |
-| **[Real-time Chat App](https://github.com/Aswin-cs/chatapp)** | Modern messaging application with real-time chat, authentication, and mobile UI. | `JavaScript`, `WebSocket` |
-| **[Crowdera Foundation](https://github.com/Aswin-cs/crowdera_foundation)** | Fundraising platform for campaign management, donation tracking, and impact metrics. | `TypeScript`, `Analytics` |
-| **[Carbon Footprint Tracker](https://github.com/Aswin-cs/Carbon-footprint)** | Environmental impact analysis tools to track personal and organizational carbon footprint. | `TypeScript`, `Environment` |
+| **[TunedIn](https://github.com/Aswin-cs/TunedIn)** | Music player project and the account's most-starred repository. | `TypeScript` |
+| **[Kordena GenAI Event Planner](https://github.com/Aswin-cs/Kordena---GenAI-Event-Planner)** | Generative AI event-planning project. | `TypeScript` |
+| **[Urban Air Quality](https://github.com/Aswin-cs/gen-ai-urban-air-quality)** | Generative AI project focused on urban air quality. | `TypeScript` |
+| **[Smart Stadiums & Tournament Operations](https://github.com/Aswin-cs/Smart-Stadiums-and-Tournament-Operations)** | Stadium management and tournament operations project. | `JavaScript` |
+| **[City Salon Marketplace](https://github.com/Aswin-cs/city-salon-marketplace)** | Salon services marketplace project. | `TypeScript` |
 
 <br />
 
