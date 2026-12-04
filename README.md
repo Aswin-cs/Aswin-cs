@@ -7,9 +7,9 @@
 <div align="center">
   <a href="https://git.io/typing-svg">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=4000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&height=50&lines=Full-Stack+Developer+based+in+India;TypeScript+%7C+React+%7C+Node.js;Architecting+Scalable+Solutions;Open+for+Collaboration+%26+Freelance" />
-      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=4000&pause=1000&color=0969DA&center=true&vCenter=true&width=600&height=50&lines=Full-Stack+Developer+based+in+India;TypeScript+%7C+React+%7C+Node.js;Architecting+Scalable+Solutions;Open+for+Collaboration+%26+Freelance" />
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=4000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&height=50&lines=Full-Stack+Developer+based+in+India;TypeScript+%7C+React+%7C+Node.js;Architecting+Scalable+Solutions;Open+for+Collaboration+%26+Freelance" alt="Typing SVG" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=4000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&height=50&lines=Full-Stack+Developer+building+real-time+apps;TypeScript+%7C+React+%7C+Next.js+%7C+Node.js" />
+      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=4000&pause=1000&color=0969DA&center=true&vCenter=true&width=600&height=50&lines=Full-Stack+Developer+building+real-time+apps;TypeScript+%7C+React+%7C+Next.js+%7C+Node.js" />
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=4000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&height=50&lines=Full-Stack+Developer+building+real-time+apps;TypeScript+%7C+React+%7C+Next.js+%7C+Node.js" alt="Typing SVG" />
     </picture>
   </a>
 </div>
@@ -59,29 +59,29 @@ I specialize in architecting and developing robust full-stack applications. My c
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=Aswin-cs&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&bg_color=0D1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=Aswin-cs&show_icons=true&theme=transparent&hide_border=true&title_color=0969DA&text_color=24292F&icon_color=0969DA&bg_color=FFFFFF" />
-    <img height="192px" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Aswin-cs&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&bg_color=0D1117" alt="GitHub Stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=Aswin-cs&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=Aswin-cs&show_icons=true&theme=transparent&hide_border=true&title_color=0969DA&text_color=24292F&icon_color=0969DA" />
+    <img height="192px" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Aswin-cs&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" alt="GitHub Stats" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Aswin-cs&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9&bg_color=0D1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Aswin-cs&layout=compact&theme=transparent&hide_border=true&title_color=0969DA&text_color=24292F&bg_color=FFFFFF" />
-    <img height="192px" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Aswin-cs&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9&bg_color=0D1117" alt="Top Languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Aswin-cs&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Aswin-cs&layout=compact&theme=transparent&hide_border=true&title_color=0969DA&text_color=24292F" />
+    <img height="192px" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Aswin-cs&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" />
   </picture>
 </div>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Aswin-cs&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9&sideNums=C9D1D9&sideLabels=C9D1D9&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&currStreakNum=C9D1D9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Aswin-cs&theme=transparent&hide_border=true&title_color=0969DA&text_color=24292F&sideNums=24292F&sideLabels=24292F&ring=0969DA&fire=0969DA&currStreakLabel=0969DA&currStreakNum=24292F" />
-    <img height="170px" src="https://github-readme-streak-stats.herokuapp.com/?user=Aswin-cs&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9&sideNums=C9D1D9&sideLabels=C9D1D9&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&currStreakNum=C9D1D9" alt="GitHub Streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Aswin-cs&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9&sideNums=C9D1D9&sideLabels=C9D1D9&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&currStreakLabel=C9D1D9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Aswin-cs&theme=transparent&hide_border=true&title_color=0969DA&text_color=24292F&sideNums=24292F&sideLabels=24292F&ring=0969DA&fire=0969DA&currStreakNum=24292F&currStreakLabel=24292F" />
+    <img height="170px" src="https://github-readme-streak-stats.herokuapp.com/?user=Aswin-cs&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9&sideNums=C9D1D9&sideLabels=C9D1D9&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&currStreakLabel=C9D1D9" alt="GitHub Streak" />
   </picture>
 </div>
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Aswin-cs&theme=react-dark&hide_border=true&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Aswin-cs&theme=github&hide_border=true&bg_color=FFFFFF&color=0969DA&line=0969DA&point=24292F" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Aswin-cs&theme=github&hide_border=true&bg_color=FFFFFF&color=0969DA&line=0969DA&point=0969DA" />
     <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Aswin-cs&theme=react-dark&hide_border=true&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF" alt="Activity Graph" />
   </picture>
 </div>
@@ -94,7 +94,8 @@ I specialize in architecting and developing robust full-stack applications. My c
 
 | Top Projects | Description | Tech Stack |
 |:---|:---|:---|
-| **[TunedIn](https://github.com/Aswin-cs/TunedIn)** | Music player project and the account's most-starred repository. | `TypeScript` |
+| **[SafaiWatch Frontend](https://github.com/Aswin-cs/safaiwatch-frontend)** / **[Backend](https://github.com/Aswin-cs/safaiwatch-backend)** | Real-time civic waste-reporting platform with live mapping, AI photo verification, community updates, and cleanup tracking. | `Next.js` `React` `TypeScript` `Socket.IO` |
+| **[JurisAI](https://github.com/Aswin-cs/ai-app)** | AI-powered legal intelligence platform for contract analysis, risk assessment, statutory clause review, and document-specific follow-up chat. | `Next.js` `Gemini AI` `MongoDB` `TypeScript` |
 | **[Kordena GenAI Event Planner](https://github.com/Aswin-cs/Kordena---GenAI-Event-Planner)** | Generative AI event-planning project. | `TypeScript` |
 | **[Urban Air Quality](https://github.com/Aswin-cs/gen-ai-urban-air-quality)** | Generative AI project focused on urban air quality. | `TypeScript` |
 | **[Smart Stadiums & Tournament Operations](https://github.com/Aswin-cs/Smart-Stadiums-and-Tournament-Operations)** | Stadium management and tournament operations project. | `JavaScript` |
